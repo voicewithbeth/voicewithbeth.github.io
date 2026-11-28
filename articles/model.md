@@ -21,3 +21,10 @@ Generally, we want voice models to be:
 * Real people, not cartoons, voice-acted, or post-processed for media.
 * Speaking naturally, not singing or otherwise performing.
 
+
+## Having trouble deciding?
+
+The
+<a href="https://dialectsarchive.com" target="_blank">International Dialects of English Archive (IDEA)</a>
+has recordings (generally of the standard [Comma Gets a Cure](/comma) passage) from English speakers across the world.
+Chances are you can find a recording similar enough to where you live (or where you grew up) that will work just fine.
