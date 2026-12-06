@@ -14,7 +14,8 @@ As far as I'm concerned, surgery is a personal decision for those who choose to 
 The vast majority can achieve far beyond their voice goals through training alone,
 but even I recognize that some minority of people can expect a benefit from the right choice of procedure.
 Even so, people who go through vocal surgery generally still need to train some aspects of their new voice.
-[Here's a video interview with someone who had the surgery.](https://www.youtube.com/watch?v=0j614_-mXaY)
+Here's [a video interview with someone who had the surgery](https://www.youtube.com/watch?v=lfuLzN4ab_4)
+and here's [her own earlier remarks on the subject](https://www.youtube.com/watch?v=0j614_-mXaY).
 
 Training comes with neither a convalescent period nor the risk of surgical complications.
 With training, you can easily adjust your sound at will,
