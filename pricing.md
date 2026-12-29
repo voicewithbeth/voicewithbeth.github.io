@@ -12,7 +12,7 @@ If you are particularly flush and can afford to pay double, then you'd be suppor
 
 ## Discount Programs:
 
-** New Year, New Voice:**
+**New Year, New Voice:**
 From 28 December 2026 through 31 January 2027, take 20% off full-price lessons.
 See [our ad here](https://www.reddit.com/r/transvoice/comments/1yvvfld/new_year_new_voice_discounted_lessons_with_the/).
 
