@@ -12,6 +12,10 @@ If you are particularly flush and can afford to pay double, then you'd be suppor
 
 ## Discount Programs:
 
+** New Year, New Voice:**
+From 28 December 2026 through 31 January 2027, take 20% off full-price lessons.
+See [our ad here](https://www.reddit.com/r/transvoice/comments/1yvvfld/new_year_new_voice_discounted_lessons_with_the/).
+
 **Student Rates:**
 If you have a current student e-mail (`.edu` or similar national domain like `.ac.uk`), then everything is 30% off.
 That means individual sessions would be $35/hour and the four-session value-pack would be $105.
