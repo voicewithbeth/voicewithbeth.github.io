@@ -3,7 +3,7 @@ layout: page
 title: About Me
 ---
 
-Hi! My name is Beth. Thank you for your interest in my voice coaching services!
+Hi! My name is Beth. *(She/Her.)* Thank you for your interest in my voice coaching services!
 
 
 ## I learned how to teach:
